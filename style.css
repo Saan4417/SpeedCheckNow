@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    --bg-color: #1a1a1a;
+    --gauge-bg: #2c2c2c;
+    --text-color: #ffffff;
+    --accent-color: #00ffdd;
+    --gauge-fill-color: #00ffdd;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    padding: 2rem;
+    background-color: #242424;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 255, 221, 0.1);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.gauges {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.gauge {
+    width: 200px;
+}
+
+.gauge h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.gauge-inner {
+    position: relative;
+    width: 200px;
+    height: 100px;
+    background: var(--gauge-bg);
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    overflow: hidden;
+}
+
+.gauge-fill {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--gauge-fill-color);
+    transform-origin: center top;
+    transition: transform 0.5s ease-out;
+    transform: rotate(0.5turn); /* Default to full */
+}
+
+.gauge-cover {
+    position: absolute;
+    top: 25%;
+    left: 0;
+    width: 100%;
+    height: 200%;
+    background: #242424;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 1rem;
+    box-sizing: border-box;
+}
+
+
+.gauge-cover span {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#start-btn {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#start-btn:hover {
+    box-shadow: 0 0 20px rgba(0, 255, 221, 0.5);
+    transform: translateY(-3px);
+}
+
+#start-btn:active {
+    transform: translateY(0);
+}
+
+.results {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+    gap: 1rem;
+}
+
+.result-item {
+    background-color: var(--gauge-bg);
+    padding: 1rem;
+    border-radius: 10px;
+    width: 120px;
+}
+
+.result-item h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: var(--accent-color);
+}
+
+.result-item p {
+    margin-bottom: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1.5rem;
+    }
+    .gauges {
+        flex-direction: column;
+        align-items: center;
+    }
+    .gauge {
+        margin-bottom: 1rem;
+    }
+    .results {
+        flex-direction: column;
+        align-items: center;
+    }
+    .result-item {
+        width: 80%;
+    }
+}

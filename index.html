@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedCheckNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SpeedCheckNow</h1>
+        <div class="gauges">
+            <div class="gauge">
+                <h2>Download</h2>
+                <div class="gauge-inner">
+                    <div class="gauge-fill"></div>
+                    <div class="gauge-cover"><span>0.00</span> Mbps</div>
+                </div>
+            </div>
+            <div class="gauge">
+                <h2>Upload</h2>
+                <div class="gauge-inner">
+                    <div class="gauge-fill"></div>
+                    <div class="gauge-cover"><span>0.00</span> Mbps</div>
+                </div>
+            </div>
+        </div>
+        <button id="start-btn">Start Test</button>
+        <div class="results">
+            <div class="result-item">
+                <h3>Ping</h3>
+                <p><span>-</span> ms</p>
+            </div>
+            <div class="result-item">
+                <h3>Jitter</h3>
+                <p><span>-</span> ms</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
